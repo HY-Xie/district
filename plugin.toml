@@ -1,1 +1,14 @@
+[plugin]
+summary = '地区插件'
+version = '2.0'
+description = '地区插件，用于管理地区信息'
+author = 'HY Xie'
+
 [app]
+extend = 'admin'
+
+
+[api.district]
+prefix = '/districts'
+# 标签，用于 Swagger 文档
+tags = '系统地区管理'
